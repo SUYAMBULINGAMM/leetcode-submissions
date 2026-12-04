@@ -47,6 +47,7 @@ Java/submissions/1-two-sum/
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SUYAMBULINGAMM/Leetcode_Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SUYAMBULINGAMM/Leetcode_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
@@ -59,6 +60,7 @@ Java/submissions/1-two-sum/
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SUYAMBULINGAMM/Leetcode_Problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SUYAMBULINGAMM/Leetcode_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |

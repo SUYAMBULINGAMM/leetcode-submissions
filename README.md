@@ -78,4 +78,8 @@ Java/submissions/1-two-sum/
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/SUYAMBULINGAMM/Leetcode_Problems/tree/master/1352-product-of-the-last-k-numbers) |
+## Database
+|  |
+| ------- |
+| [0577-employee-bonus](https://github.com/SUYAMBULINGAMM/Leetcode_Problems/tree/master/0577-employee-bonus) |
 <!---LeetCode Topics End-->
